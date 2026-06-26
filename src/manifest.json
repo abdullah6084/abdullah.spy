@@ -1,0 +1,19 @@
+{
+  "name": "Abdullah Spy",
+  "short_name": "Spy",
+  "description": "Оффлайн игра Шпион для компании друзей.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070b19",
+  "theme_color": "#6d42dc",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
